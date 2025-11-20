@@ -1,0 +1,5 @@
+{
+  "name": "Tiny Planet Battle Royale",
+  "description": "A multiplayer battle royale on a tiny spherical world. Grow your bot, collect boosts, and roll the dice to consume enemies.",
+  "requestFramePermissions": []
+}
